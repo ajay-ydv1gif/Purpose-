@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Supriya ❤️</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: Arial, sans-serif;
+}
+
+body{
+  background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:white;
+}
+
+.box{
+  background: rgba(0,0,0,0.6);
+  padding:30px;
+  border-radius:15px;
+  text-align:center;
+  width:90%;
+  max-width:400px;
+  box-shadow:0 0 20px rgba(0,0,0,0.5);
+}
+
+h1{
+  margin-bottom:15px;
+}
+
+p{
+  margin-bottom:20px;
+  line-height:1.6;
+}
+
+button{
+  padding:12px 25px;
+  margin:10px;
+  border:none;
+  border-radius:30px;
+  font-size:16px;
+  cursor:pointer;
+}
+
+.yes{
+  background:#ff4d6d;
+  color:white;
+}
+
+.no{
+  background:#555;
+  color:white;
+}
+
+.music{
+  background:#1db954;
+  color:white;
+  margin-top:15px;
+}
+
+small{
+  display:block;
+  margin-top:15px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="box">
+  <h1>Supriya ❤️</h1>
+
+  <p>
+    I don’t know the perfect way to say this,<br>
+    but my heart already knows.<br><br>
+    Will you be my girlfriend? 🌸
+  </p>
+
+  <button class="yes" onclick="yesClick()">Yes 💖</button>
+  <button class="no" onclick="noClick()">No 🌼</button>
+
+  <button class="music" onclick="playMusic()">▶ Play Music</button>
+
+  <small>Whatever you choose, I’ll respect it 🌷</small>
+</div>
+
+<audio id="song">
+  <source src="https://dl.dropboxusercontent.com/scl/fi/1y7k8m4nq7j2qz6r7p5z1/romantic.mp3?rlkey=example&dl=1" type="audio/mpeg">
+</audio>
+
+<script>
+function playMusic(){
+  document.getElementById("song").play();
+}
+
+function yesClick(){
+  window.location.href = "https://docs.google.com/forms/d/e/1FAIpQLSfAuOkClWe_8NJ-3MPMQhaeoMQc4NxR9v3q_ye6SoBMlugxWg/viewform?usp=dialog";
+}
+
+function noClick(){
+  alert("No worries 😊 Thank you for being honest 💙");
+}
+</script>
+
+</body>
+</html>
